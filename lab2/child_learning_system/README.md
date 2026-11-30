@@ -29,3 +29,5 @@ py main.py
 3. В `Storage.saveAttempt(attempt)` и `Storage.saveProgress(progress)` не передаётся `ChildProfile`, поэтому новые попытки не привязываются к ребёнку.
 4. В окне 2 («Выбор направления») недоступны баллы и прогресс по темам — `ChildWindow` не связан с `ProgressService` или `Storage`.
 5. В окне 5 («Результат: неверно») и окне 6 («Последние задания») недоступны название темы, текст задания и правильный ответ — `Attempt` не хранит ссылку на `Task`.
+
+Ссылка на материалы: https://drive.google.com/drive/folders/1khpFpsy6twFPRAXniW_LLrJsPb67fTSa
